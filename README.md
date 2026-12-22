@@ -3,6 +3,6 @@
 Ce dépôt sert seulement à distribuer l'application Android **No-addict** (fichier APK).
 Le code de l'application n'est pas ici.
 
-**Télécharger la dernière version :** https://no-addict.aroniainaralambo.workers.dev/android
+**Télécharger la dernière version :** https://no-addict.no-addict.workers.dev/android
 
 Chaque nouvelle version est publiée dans les *Releases* de ce dépôt, avec le fichier `no-addict.apk`.
